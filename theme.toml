@@ -67,7 +67,7 @@ buttons = [{ action = "close", side = "right", size = 14, image = "titlebar/clos
 [bar]
 position = "top"
 background = "opaque"
-left = [{ id = "omarchy.menu", mark = "theme", mark_size = 15 }, "omarchy.workspaces"]
+left = [{ id = "omarchy.menu", mark = "theme", mark_size = 15 }, { id = "omarchy.workspaces", image = "marks/used.svg", image_active = "marks/active.svg", image_empty = "marks/empty.svg", image_size = 13 }]
 center = [{ id = "omarchy.clock", format = "ddd  HH:mm", format_alt = "d MMMM yyyy" }]
 right = [
   "omarchy.indicators",
@@ -87,6 +87,14 @@ visibility = "off"
 
 [desktop]
 side = "off"
+widgets = [
+  { id = "clock", position = "bottom-left", offset = [44, 118], size = 120, format = "HH:mm", font = "LuffBlackItalic.ttf" },
+  { id = "date", position = "bottom-left", offset = [52, 96], size = 18 },
+  { id = "playing", position = "top-left", offset = [52, 48], size = 16 },
+]
+
+[osd]
+position = "top"
 
 [lock]
 layout = "corner"

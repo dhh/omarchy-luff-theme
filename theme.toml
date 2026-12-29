@@ -1,0 +1,259 @@
+[theme]
+name = "Luff"
+description = "Sunlight through a racing sail"
+mode = "light"
+
+[colors]
+accent = "#aa0020"
+selection = "#cfe6ff"
+muted = "#6a7c96"
+background = "#ffffff"
+dark_background = "#f2f8fe"
+darker_background = "#d5dfea"
+lighter_background = "#e5f3ff"
+foreground = "#08162f"
+dark_foreground = "#364863"
+red = "#aa0020"
+yellow = "#7a5a00"
+orange = "#a84300"
+green = "#1c6b34"
+cyan = "#00667a"
+blue = "#003bc1"
+magenta = "#8a1f7a"
+brown = "#6b4423"
+bright_red = "#d0062a"
+bright_yellow = "#8a6800"
+bright_green = "#22803f"
+bright_cyan = "#007a92"
+bright_blue = "#1f5af0"
+bright_magenta = "#a6309a"
+light_foreground = "#08162f"
+bright_foreground = "#08162f"
+
+[hyprland]
+gaps_in = 4
+gaps_out = 10
+border_size = 1
+rounding = 6
+active_border = "#6d86a6"
+inactive_border = "#99acc4"
+active_opacity = 1.0
+inactive_opacity = 1.0
+
+[hyprland.shadow]
+enabled = true
+range = 22
+render_power = 3
+offset = [0, 8]
+color = "#08162f40"
+
+[windows.titlebar]
+height = 34
+color = "#e5f3ff"
+image = "titlebar/bar.svg"
+image_inactive = "titlebar/bar-inactive.svg"
+icon = false
+title = true
+font = "Luff Sans"
+font_size = 14
+font_weight = "bold"
+align = "left"
+text_color = "#08162f"
+text_color_inactive = "#364863"
+padding = 14
+button_padding = 8
+buttons = [{ action = "close", side = "right", size = 14, image = "titlebar/close.svg", image_hover = "titlebar/close-hover.svg" }]
+
+[bar]
+position = "top"
+background = "opaque"
+left = [{ id = "omarchy.menu", mark = "theme", mark_size = 15 }, "omarchy.workspaces"]
+center = [{ id = "omarchy.clock", format = "ddd  HH:mm", format_alt = "d MMMM yyyy" }]
+right = [
+  "omarchy.indicators",
+  "omarchy.tray",
+  "omarchy.camera",
+  "omarchy.keyboard-layout",
+  "omarchy.system-update",
+  "omarchy.agents",
+  "omarchy.bluetooth",
+  "omarchy.audio",
+  "omarchy.network",
+  { id = "omarchy.power", show_percentage = true },
+]
+
+[dock]
+visibility = "off"
+
+[desktop]
+side = "off"
+
+[lock]
+layout = "corner"
+blur = false
+
+[terminal]
+font = "Luff Mono"
+
+[shell.font]
+family = "Luff Sans"
+file = "LuffSans.ttf"
+base_size = 13
+
+[shell.bar]
+icon_file = "luff-icons.ttf"
+background = "#ffffff"
+background_alpha = 1.0
+text = "#08162f"
+active = "#aa0020"
+scale_with_font = false
+size_horizontal = 30
+size_vertical = 34
+border = "#99acc4"
+border_width = "0 0 1 0"
+
+[shell.hyprland]
+active_border = "#99acc4"
+active_border_foreground = "#99acc4"
+
+[shell.controls]
+normal_color = "#08162f"
+normal_fill_alpha = 0
+normal_border = "#6d86a6"
+normal_border_width = 1
+normal_border_alpha = 0.35
+hover_cursor_color = "#08162f"
+hover_cursor_fill_alpha = 0.1
+hover_cursor_border = "#6d86a6"
+hover_cursor_border_width = 1
+hover_cursor_border_alpha = 0.6
+focus_color = "#08162f"
+focus_fill_alpha = 0.1
+focus_border = "#6d86a6"
+focus_border_width = 1
+focus_border_alpha = 1.0
+selected_color = "#ffffff"
+selected_background = "#aa0020"
+selected_border = "#aa0020"
+selected_border_width = 0
+selected_border_alpha = 1.0
+pressed_fill_alpha = 0.2
+field_border = "#6d86a6"
+field_focus_border = "#aa0020"
+selection_color = "#aa0020"
+selection_fill_alpha = 0.35
+
+[shell.popups]
+background = "#ffffff"
+background_alpha = 1.0
+text = "#08162f"
+border = "#99acc4"
+border_width = 1
+border_alpha = 1.0
+shadow_color = "#08162f"
+shadow_alpha = 0.28
+shadow_blur = 28
+shadow_offset_y = 8
+
+[shell.tooltip]
+background = "#ffffff"
+background_alpha = 1.0
+text = "#08162f"
+border = "#99acc4"
+border_width = 1
+border_alpha = 1.0
+
+[shell.notifications]
+background = "#ffffff"
+background_alpha = 1.0
+text = "#08162f"
+border = "#99acc4"
+border_width = 1
+border_alpha = 1.0
+shadow_color = "#08162f"
+shadow_alpha = 0.28
+shadow_blur = 28
+shadow_offset_y = 8
+countdown = "#aa0020"
+
+[shell.menu]
+background = "#ffffff"
+background_alpha = 1.0
+text = "#08162f"
+border = "#99acc4"
+border_width = 1
+border_alpha = 1.0
+shadow_color = "#08162f"
+shadow_alpha = 0.28
+shadow_blur = 28
+shadow_offset_y = 8
+scrim = "#000000"
+scrim_alpha = 0
+selected_background = "#aa0020"
+selected_background_alpha = 1.0
+selected_text = "#ffffff"
+selected_border = "#aa0020"
+selected_border_width = 0
+selected_border_alpha = 1.0
+
+[shell.launcher]
+background = "#ffffff"
+background_alpha = 1.0
+text = "#08162f"
+border = "#99acc4"
+border_width = 1
+border_alpha = 1.0
+shadow_color = "#08162f"
+shadow_alpha = 0.28
+shadow_blur = 28
+shadow_offset_y = 8
+scrim = "#000000"
+scrim_alpha = 0
+selected_background = "#aa0020"
+selected_background_alpha = 1.0
+selected_text = "#ffffff"
+selected_border = "#aa0020"
+selected_border_width = 0
+selected_border_alpha = 1.0
+
+[shell.dictation]
+shape = "wave"
+colors = "#f40822 #003bc1 #08162f"
+
+[shell.polkit]
+background = "#ffffff"
+background_alpha = 1.0
+text = "#08162f"
+border = "#99acc4"
+border_width = 1
+border_alpha = 1.0
+shadow_color = "#08162f"
+shadow_alpha = 0.28
+shadow_blur = 28
+shadow_offset_y = 8
+border_error = "#aa0020"
+text_error = "#aa0020"
+scrim = "#000000"
+scrim_alpha = 0.3
+accent = "#aa0020"
+
+[shell.lock]
+background = "#ffffff"
+background_alpha = 1.0
+text = "#08162f"
+placeholder = "#364863"
+text_error = "#aa0020"
+border = "#99acc4"
+border_active = "#aa0020"
+border_error = "#aa0020"
+border_width = 1
+border_alpha = 1.0
+selection = "#aa0020"
+selection_alpha = 0.45
+
+[shell.image_picker]
+text = "#08162f"
+selected_border = "#aa0020"
+selected_border_alpha = 1.0
+unselected_border = "#99acc4"
+unselected_border_alpha = 0.4

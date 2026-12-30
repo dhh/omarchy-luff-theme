@@ -65,7 +65,6 @@ button_padding = 8
 buttons = [{ action = "close", side = "right", size = 14, image = "titlebar/close.svg", image_hover = "titlebar/close-hover.svg" }]
 
 [bar]
-position = "top"
 background = "opaque"
 left = [{ id = "omarchy.menu", mark = "theme", mark_size = 15 }, { id = "omarchy.workspaces", image = "marks/used.svg", image_active = "marks/active.svg", image_empty = "marks/empty.svg", image_size = 13 }]
 center = [{ id = "omarchy.clock", format = "ddd  HH:mm", format_alt = "d MMMM yyyy" }]
